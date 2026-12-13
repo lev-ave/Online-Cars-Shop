@@ -18,8 +18,8 @@ function Cart(){
     );
   }
     return(
-        <div className="flex flex-col justify-between bg-[#3e0000] h-screen text-white py-10">
-          <div className="flex flex-row gap-10 px-5">
+        <div className="flex flex-col justify-between bg-[#3e0000] min-h-dvh sm:min-h-125 lg:h-screen xl:h-screen text-white py-10">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 justify-center gap-10 px-5">
             {cart.map(item => <ProductCard product={item} removeFromCart={removeFromCart}/>)}
           </div>
           <div className="mt-10 flex items-end px-10 justify-between border-t pt-6">
